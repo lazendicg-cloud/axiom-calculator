@@ -1,0 +1,4 @@
+# Runtime: Python 3.10+ with Tk 8.6 and no third-party packages.
+# Build-time dependencies for build_exe.ps1 and tools/make_icon.py:
+pyinstaller>=6.0
+Pillow>=10.0

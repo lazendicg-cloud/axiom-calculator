@@ -1,0 +1,18 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local session/testing data
+.demo-data/
+.demo-pid.txt
+data/
+*.log
+*.tmp
+
+# Generated build output and local tooling
+build/
+dist/
+.pyinstaller-src/
